@@ -1,11 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!--  Guide from: 'https://docs.pyscript.net/2025.8.1/beginning-pyscript/'. -->
-    <title>🦜 Polyglot - Piratical PyScript</title>
-</head>
-<body>    
-</body>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!--  Guide from: 'https://docs.pyscript.net/2025.8.1/beginning-pyscript/'. -->
+        <title>🦜 Polyglot - Piratical PyScript</title>
+        <!--
+        External CSS stylesheet: 'https://www.w3schools.com/html/html_css.asp', 'https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/link'.
+        - In this case, PyScript CSS.
+        -->
+        <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+        <!-- TODO: include custom css; e.g. '<link rel="stylesheet" href="./styles/style.css">'. Reference multiple external CSS links: 'https://www.programminghead.com/how-to-link-multiple-css-style-sheets-in-html'. -->
+        <!-- Script call; e.g. this js script tag bootstraps PyScript. -->
+        <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+    </head>
+    <body>
+        <!-- Calls python file, and executes in terminal-like display. -->
+        <!-- <script type="py" src="./io_dir-input/config/main.py" config="./io_dir-input/config/pyscript.json" terminal></script> -->
+        <h1>Polyglot 🦜 💬 🇬🇧 ➡️ 🏴‍☠️</h1>
+        <p>Translate English into Pirate speak...</p>
+        <input type="text" name="english" id="english" placeholder="Type English here..." />
+        <!-- 'py-click' attribute indicates which (python) FUNCTION to call. Ref.: 'https://docs.pyscript.net/2025.8.1/api/#html-attributes'. -->
+        <button py-click="translate_english">Translate</button>
+        <!-- Initial, empty div for translation results. -->
+        <div id="output"></div>
+        <!-- Python script call: 'type="py"' attribute tells BROWSER to use PyScript. -->
+        <script type="py" src="./io_dir-input/config/main.py" config="./io_dir-input/config/pyscript.json"></script>
+    </body>
 </html>
